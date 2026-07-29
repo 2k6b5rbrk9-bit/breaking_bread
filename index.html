@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Breaking Bread — Todo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Todo List</h1>
+    <form id="todo-form">
+      <input id="todo-input" placeholder="What needs doing?" autocomplete="off" />
+      <button type="submit">Add</button>
+    </form>
+
+    <div class="controls">
+      <label><input type="checkbox" id="hide-completed"> Hide completed</label>
+      <select id="filter">
+        <option value="all">All</option>
+        <option value="active">Active</option>
+        <option value="completed">Completed</option>
+      </select>
+    </div>
+
+    <ul id="todo-list" aria-live="polite"></ul>
+    <p id="empty-message" class="muted">No todos yet — add one above.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
